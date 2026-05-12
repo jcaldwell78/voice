@@ -1,0 +1,16 @@
+# Core
+soundfile>=0.12.1
+numpy
+scipy
+
+# Kokoro
+kokoro>=0.9.0
+# Also requires: espeak-ng (system package)
+# macOS:  brew install espeak-ng
+# Ubuntu: apt install espeak-ng
+
+# Piper: uses the binary instead of piper-tts (piper-tts doesn't support Python 3.10)
+# Binary is downloaded automatically via: python compare_tts.py --download-piper
+
+# Coqui
+TTS>=0.22.0
